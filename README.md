@@ -5,6 +5,10 @@ Aplicacion de muestreos con arquitectura independiente:
 - `app de muestreadores` (mobile en `apps/mobile`)
 - backend compartido FastAPI (`backend/`)
 
+## Documentacion de handoff
+
+- Documento de entrega a produccion: `docs/HANDOFF_PRODUCCION.md`
+
 ## Requisitos
 
 - Node.js 20+
